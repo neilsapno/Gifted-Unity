@@ -80,12 +80,15 @@ tmpinst-dir.stamp
 *.unitypackage.meta
 *.app
 
+<<<<<<< HEAD
 # APIs
 google-services.json
 pushNotificationsSettings.asset
 UnityPlayerAccountSettings.asset
 
 
+=======
+>>>>>>> 2f55f2f21fe841dcde408c369553a9c29989b261
 # Crashlytics generated file
 crashlytics-build.properties
 
@@ -142,4 +145,7 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+<<<<<<< HEAD
 
+=======
+>>>>>>> 2f55f2f21fe841dcde408c369553a9c29989b261
