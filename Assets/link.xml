@@ -1,0 +1,8 @@
+<linker>
+    <assembly fullname="Unity.Services.Core" preserve="all" ignoreIfMissing="1" />
+    <assembly fullname="Unity.Services.Core.Registration" preserve="all" ignoreIfMissing="1" />
+    <assembly fullname="Unity.Services.Authentication" preserve="all" ignoreIfMissing="1" />
+    <assembly fullname="Unity.Services.Leaderboards" preserve="all" ignoreIfMissing="1" />
+    <assembly fullname="Unity.Services.PushNotifications" preserve="all" ignoreIfMissing="1" />
+    <assembly fullname="Unity.Services.Analytics" preserve="all" ignoreIfMissing="1" />
+</linker>

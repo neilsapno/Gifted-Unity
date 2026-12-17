@@ -1,0 +1,3 @@
+# Keep UGS Push Notifications JNI classes & callback interface from R8 stripping/obfuscation
+-keep class com.unity.services.pushnotifications.android.** { *; }
+-keep interface com.unity.services.pushnotifications.android.** { *; }

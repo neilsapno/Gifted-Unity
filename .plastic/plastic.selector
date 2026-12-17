@@ -1,0 +1,3 @@
+repository "Gifted/Gifted@18966805248986@cloud"
+  path "/"
+    smartbranch "/main"
